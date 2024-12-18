@@ -1,5 +1,3 @@
-##MechMind Configuration Values
-
 MechMind provides many features that are configurable at run-time (versus compile-time).  Some of these features are very hardware specific and once setup correctly, should probably not be changed.  Some of these include:
 - Which controller type will be used for user input at runtime
 - Whether or not a PCA9685 based PWM controller is present or not
