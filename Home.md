@@ -51,7 +51,7 @@ Here is an initial set of documentation:
 - [[DriverConfig]]
 - [[ConsoleCommands]]
 - [[ConfigValues]]
-- [[CommandBFN]]
+- [[CommandBNF]]
 - [[TriggerDocumentation]]
 
 ## Getting Started
