@@ -15,7 +15,7 @@ It is designed to run exclusively on ESP32 based microcontrollers and to be comp
 - **Extensible Controller Support**:
   - Supports multiple game controllers including:
     - Single/Dual Bluetooth Sony Move Controllers
-    - Generic PS3 Bluetooth controllers (Coming soon)
+    - Generic PS3 Bluetooth controllers
     - Generic Xbox Bluetooth Controllers (Coming soon)
     - Widely available Bluetooth Low Energy Ring style "VR controllers"
     - Custom ESPNow based controllers (Future implementation)
