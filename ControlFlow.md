@@ -1,1 +1,1 @@
-![image](https://github.com/user-attachments/assets/2c107015-fdbd-41d3-ae9f-b0f91fc20038)
+![MechMind Control Flow](https://github.com/user-attachments/assets/ba718314-2502-4929-b7e7-7dfeeb8ae2df)
