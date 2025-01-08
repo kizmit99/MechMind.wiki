@@ -29,10 +29,10 @@
 
 ### Drive Stick Functionality
 
-- **StickOn**
+- **StickEnable**
   - **Description**: Enable the Drive joystick.
 
-- **StickOff**
+- **StickDisable**
   - **Description**: Disable the Drive joystick.
 
 - **StickToggle**
@@ -40,32 +40,32 @@
 
 ### Auto Dome Functionality
 
-- **AutoDomeOn**
+- **DomeAutoOn**
   - **Description**: Enable the Auto Dome functionality.
 
-- **AutoDomeOff**
+- **DomeAutoOff**
   - **Description**: Disable the Auto Dome functionality.
 
-- **AutoDomeToggle**
+- **DomeAutoToggle**
   - **Description**: Toggle the enabled state of the Auto Dome Functionality.
 
-### Trigger and Action Commands
+### Action Commands
 
-- **SetTrigger \<trigger> \<action>**
-  - **Description**: Configure the Action associated with the specified Trigger - persistent across restarts.
+- **SetAction \<action> \<cmdList>**
+  - **Description**: Configure the Commands associated with the specified Action - persistent across restarts.
   - **Parameters**:
-    - **trigger**: The Trigger to override.
-    - **action**: The new Action (list of instructions) to associate with the Trigger.
+    - **action**: The Action to override.
+    - **cmdList**: The new list of instructions to associate with the Action.
 
 - **Play \<command>**
-  - **Description**: Execute the specified Trigger or Action.
+  - **Description**: Execute the specified Command or Action.
   - **Parameters**:
-    - **command**: This can be a Trigger, or a list of instructions (see ListConfig for examples).
+    - **command**: This can be a Action, or a list of instructions (see ListConfig for examples).
 
-- **ResetTrigger \<trigger>**
-  - **Description**: Restore the default Action associated with the specified Trigger - persistent across restarts.
+- **ResetAction \<action>**
+  - **Description**: Restore the default Commands associated with the specified Action - persistent across restarts.
   - **Parameters**:
-    - **trigger**: The Trigger to override.
+    - **action**: The Action to override.
 
 ### Panel Testing
 
