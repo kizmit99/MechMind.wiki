@@ -1,1 +1,1 @@
-![image](https://github.com/user-attachments/assets/3a3a2440-cdd1-4d8f-b359-bc219efe9f45)
+![MechMind Driver Config](https://github.com/user-attachments/assets/fedd411f-0a43-4a70-ae3e-1040cc9d813d)
