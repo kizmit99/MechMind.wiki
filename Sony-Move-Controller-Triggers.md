@@ -1,1 +1,1 @@
-![SonyTriggers](https://github.com/user-attachments/assets/85531caf-5505-4bf0-aead-14f9f8279452)
+![SonyTriggers](https://github.com/user-attachments/assets/ffab5c5d-c9fb-40c0-a3d6-20154bb16255)
